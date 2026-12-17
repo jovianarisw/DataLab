@@ -44,7 +44,6 @@ Fitur ini digunakan untuk menampilkan hasil analisis yang telah dijalankan, beru
 2. ml_project.py yang berisi fungsi pemrosesan data, pemodelan Machine Learning, evaluasi, dan visualisasi.
 3. requirements.txt yang berisi daftar library yang diperlukan untuk menjalankan aplikasi.
 4. README.md yang berisi deskripsi aplikasi dan petunjuk penggunaan.
-5. iris.csv yang merupakan contoh dataset yang dapat digunakan untuk mencoba aplikasi.
 
 # Instalasi dan Cara Menjalankan DataLab
 1. Unduh atau clone repository DataLab dari Github.
@@ -100,7 +99,7 @@ Aplikasi Web: (https://datalab-ponwptszciyjtnagdq7kps.streamlit.app/)
 # Anggota Kelompok dan Pembagian Tugas
 1. Faya Syifa Nuraini (24031030010) - Penyusunan Kode, Revisi README, Penambahan Upload Data, Penambahan Desain
 2. Santang Sayidina Iqbar (24031030012) - Home, Upload Data, Preprocessing, Penyusunan Kode
-3. Rizky Indra Setiawan (24031030013) - Penyusunan Kode, Penambahan Upload data
+3. Rizky Indra Setiawan (24031030013) - Testing, Debugging
 4. Jovita Ananda Nariswari (24031030020) - README, Repository GitHub, Penyusunan Kode
 5. Yuyun Andini Susilowati (24031030022) - Desain UI/UX, Home, dan Penyajian Hasil
 

@@ -14,7 +14,7 @@ MAX_ROWS_TEXT = f"{ml.MAX_ROWS:,}".replace(",", ".")
 MEMBERS = [
     ("Faya Syifa Nuraini", "24031030010", "Penyusunan Kode, Revisi README, Penambahan Upload Data, Penambahan Desain"),
     ("Santang Sayidina Iqbar", "24031030012", "Home, Upload Data, Preprocessing, Penyusunan Kode, Data dan Deployment"),
-    ("Rizky Indra Setiawan", "24031030013", "Tugas"),
+    ("Rizky Indra Setiawan", "24031030013", "Testing, Debugging"),
     ("Jovita Ananda Nariswari", "24031030020", "README, Repository GitHub, Penyusunan Kode"),
     ("Yuyun Andini Susilowati", "24031030022", "Desain UI/UX, Home, dan Penyajian Hasil"),
 ]
@@ -221,7 +221,7 @@ if page == "Home":
 
 elif page == "Upload Data":
     head("Upload data")
-    file = st.file_uploader(f"File CSV (maks. {ml.MAX_MB} MB, {MAX_ROWS_TEXT} baris)", type="csv")
+    file = st.file_uploader(f"File CSV (maks. {ml.MAX_MB} MB, {MAX_ROWS_TEXT} baris)", type="csv", max_upload_size=ml.MAX_MB)
     if file and file.file_id != state.get("file_id"):
         try:
             if file.size > ml.MAX_MB * 1024 * 1024:
@@ -231,6 +231,8 @@ elif page == "Upload Data":
                 raise ValueError(f"Jumlah baris harus 1 sampai {MAX_ROWS_TEXT}.")
             if df.shape[1] < 2:
                 raise ValueError("Hanya 1 kolom yang terbaca. Pastikan pemisah kolom CSV adalah koma.")
+            if df.shape[1] > 30:
+                raise ValueError("Jumlah variabel maksimal 30.")
             for c in df.select_dtypes(include="bool"):
                 df[c] = df[c].astype(str)
             for key in ("sup", "clu"):
