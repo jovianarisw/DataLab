@@ -9,7 +9,7 @@ APP_NAME = "DataLab: Supervised & Unsupervised Learning"
 MAX_FEATURES = 30
 MAX_ROWS_TEXT = f"{ml.MAX_ROWS:,}".replace(",", ".")
 MEMBERS = [
-    ("Faya Syifa Nuraini", "24031030010", "Tugas"),
+    ("Faya Syifa Nuraini", "24031030010", "Penyusunan Kode, Revisi README, Penambahan Upload Data"),
     ("Santang Sayidina Iqbar", "24031030012", "Home, Upload Data, Preprocessing, Penyusunan Kode"),
     ("Rizky Indra Setiawan", "24031030013", "Tugas"),
     ("Jovita Ananda Nariswari", "24031030020", "README, Repository GitHub, Penyusunan Kode"),
