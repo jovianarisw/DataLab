@@ -102,7 +102,7 @@ Aplikasi Web: (https://datalab-ponwptszciyjtnagdq7kps.streamlit.app/)
 2. Santang Sayidina Iqbar (24031030012) - Home, Upload Data, Preprocessing, Penyusunan Kode
 3. Rizky Indra Setiawan (24031030013) - Penyusunan Kode, Penambahan Upload data
 4. Jovita Ananda Nariswari (24031030020) - README, Repository GitHub, Penyusunan Kode
-5. Yuyun Andini Susilowati (24031030022) - Tugas
+5. Yuyun Andini Susilowati (24031030022) - Desain UI/UX, Home, dan Penyajian Hasil
 
 # Sumber dan Referensi
 Sebagian kode diadaptasi dari contoh resmi scikit-learn (BSD-3-Clause) dengan bantuan AI Claude dan ChatGPT.
