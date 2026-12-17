@@ -13,7 +13,7 @@ MAX_FEATURES = 30
 MAX_ROWS_TEXT = f"{ml.MAX_ROWS:,}".replace(",", ".")
 MEMBERS = [
     ("Faya Syifa Nuraini", "24031030010", "Penyusunan Kode, Revisi README, Penambahan Upload Data, Penambahan Desain"),
-    ("Santang Sayidina Iqbar", "24031030012", "Home, Upload Data, Preprocessing, Penyusunan Kode, Data dan Deployment"),
+    ("Santang Sayidina Iqbar", "24031030012", "Home, Upload Data, Preprocessing, Penyusunan Kode, Deployment"),
     ("Rizky Indra Setiawan", "24031030013", "Testing, Debugging"),
     ("Jovita Ananda Nariswari", "24031030020", "README, Repository GitHub, Penyusunan Kode"),
     ("Yuyun Andini Susilowati", "24031030022", "Desain UI/UX, Home, dan Penyajian Hasil"),
